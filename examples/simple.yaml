@@ -1,0 +1,7 @@
+- method: GET
+  path: /ping
+  status: 200
+  body:
+    ok: true
+    message: "pong"
+
