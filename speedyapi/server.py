@@ -25,7 +25,9 @@ class _Handler(BaseHTTPRequestHandler):
         self._handle()
 
     def log_message(self, format: str, *args) -> None:  # noqa: A003
-        # Keep the default behavior but make it easy to override later.
+        # Tone down noisy logs a bit.
+        if self.path == "/ping":
+            return
         super().log_message(format, *args)
 
     def _handle(self) -> None:
@@ -57,4 +59,3 @@ def run(endpoints: List[Endpoint], host: str = "127.0.0.1", port: int = 8080) ->
         pass
     finally:
         server.server_close()
-
