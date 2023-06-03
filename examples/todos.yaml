@@ -1,0 +1,12 @@
+- method: GET
+  path: /todos
+  status: 200
+  body:
+    items:
+      - id: 1
+        title: "write docs"
+        done: false
+      - id: 2
+        title: "wire up UI"
+        done: false
+
