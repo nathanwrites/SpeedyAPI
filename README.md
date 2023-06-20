@@ -15,3 +15,14 @@ Everything in this repo is written in plain Python with a focus on readability.
   - response status
   - static or templated JSON body
 - A tiny runner reads the file and serves the API.
+
+## Quick start (sketch)
+
+- Create a virtualenv.
+- Install `pyyaml` and `pytest` if you want to poke around.
+- Write a config similar to the examples under `examples/`.
+- Run the CLI:
+
+```bash
+python -m speedyapi.cli examples/simple.yaml
+```
